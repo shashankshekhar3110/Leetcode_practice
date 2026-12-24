@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0441-arranging-coins) |
 | [0877-stone-game](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0877-stone-game) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/2139-minimum-moves-to-reach-target-score) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
