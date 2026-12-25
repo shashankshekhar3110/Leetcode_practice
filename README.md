@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0441-arranging-coins) |
+| [0672-bulb-switcher-ii](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0877-stone-game) |
 | [2139-minimum-moves-to-reach-target-score](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/2139-minimum-moves-to-reach-target-score) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -241,11 +242,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0112-path-sum) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -306,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0338-counting-bits) |
 | [0401-binary-watch](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0672-bulb-switcher-ii) |
 ## Database
 |  |
 | ------- |
