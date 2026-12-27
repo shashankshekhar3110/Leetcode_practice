@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0735-asteroid-collision) |
 | [3498-reverse-degree-of-a-string](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3894-traffic-signal-color) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/1528-shuffle-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
