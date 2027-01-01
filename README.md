@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0441-arranging-coins) |
 | [0888-fair-candy-swap](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0888-fair-candy-swap) |
@@ -419,4 +420,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0084-largest-rectangle-in-histogram) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shashankshekhar3110/Leetcode_practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
